@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS and editor
+.DS_Store
+.vscode/
+
+# Data and models (we'll generate these, not commit them)
+data/synthetic/
+*.sqlite
+*.db
