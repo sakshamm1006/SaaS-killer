@@ -1,0 +1,36 @@
+description,expected_vendor_id,kind
+GOOG*WORKSPC,google_workspace,abbreviation
+ATLSSN*JIRA SW,jira,abbreviation
+SLK TECHNOLOGIES,slack,abbreviation
+ZOOM VIDEO COMM,zoom,abbreviation
+MSFT *TEAMS,ms_teams,abbreviation
+SFDC*SALES CLD,salesforce,abbreviation
+ADOBE *CREATV CLD,adobe_cc,abbreviation
+DATADOGHQ,datadog,abbreviation
+INTUIT*QBOOKS ONLINE,quickbooks,abbreviation
+OPENAI *CHATGPT,chatgpt_team,abbreviation
+GRAMMARLY PREM,grammarly,abbreviation
+DROPBOX*PLS,dropbox,abbreviation
+LOOM INC,,unknown_saas
+CALENDLY LLC,,unknown_saas
+ZAPIER INC,,unknown_saas
+AIRTABLE,,unknown_saas
+DOCUSIGN INC,,unknown_saas
+1PASSWORD AGILEBITS,,unknown_saas
+TYPEFORM SL,,unknown_saas
+SENTRY IO,,unknown_saas
+ATLASSIAN,,ambiguous
+ZOHO CORPORATION PVT LTD,,ambiguous
+MICROSOFT CORPORATION,,ambiguous
+INTUIT INC,,ambiguous
+GOOGLE INDIA PVT LTD,,ambiguous
+ASANA YOGA STUDIO,,lookalike
+ZOOMCAR INDIA PVT LTD,,lookalike
+BOX8 FOOD ORDER,,lookalike
+MIRO FURNITURE MART,,lookalike
+NOTION PRESS BOOKS,,lookalike
+MONDAY MORNING CAFE,,lookalike
+FIGMENT RESTAURANT,,lookalike
+SLACKERS BAR AND GRILL,,lookalike
+VERCELLI PASTA HOUSE,,lookalike
+TRELLIS HOME DECOR,,lookalike

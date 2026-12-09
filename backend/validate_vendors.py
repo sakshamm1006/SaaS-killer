@@ -3,6 +3,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from normalizer import clean  # same cleaning the matcher uses
+
 VENDORS_PATH = Path(__file__).resolve().parent.parent / "data" / "vendors.json"
 
 VALID_CATEGORIES = {
@@ -53,6 +56,30 @@ def validate(vendors):
             if not isinstance(price, (int, float)) or price <= 0:
                 errors.append(f"{label}: plan '{plan.get('name')}' has invalid price {price!r}")
 
+    errors.extend(check_parent_collisions(vendors))
+    return errors
+
+
+def check_parent_collisions(vendors):
+    """An alias must not be just the START of another vendor's alias.
+    'ATLASSIAN' (Jira) vs 'ATLASSIAN TRELLO' (Trello) is a parent-company name:
+    it could belong to either product, so the matcher can never be sure."""
+    errors = []
+    cleaned = []  # (vendor_id, alias, cleaned alias tokens)
+    for v in vendors:
+        for alias in v["aliases"]:
+            cleaned.append((v["id"], alias, clean(alias).split()))
+
+    for vid, alias, toks in cleaned:
+        if not toks:
+            continue
+        for other_id, _, other_toks in cleaned:
+            if other_id != vid and len(other_toks) > len(toks) and other_toks[:len(toks)] == toks:
+                errors.append(
+                    f"{vid}: alias '{alias}' is only a prefix of a {other_id} alias "
+                    f"('{' '.join(other_toks)}') - parent-company name, too vague"
+                )
+                break
     return errors
 
 
