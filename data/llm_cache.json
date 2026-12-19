@@ -1,0 +1,242 @@
+{
+  "v1|gemini-3.5-flash-lite|INTUIT QBOOKS ONLINE|quickbooks,box,zoho_books,github,mailchimp": {
+    "vendor_id": "quickbooks",
+    "confidence": "high",
+    "reason": "Statement line explicitly references Intuit QuickBooks Online software."
+  },
+  "v1|gemini-3.5-flash-lite|LOOM|zoom,trello,monday,google_workspace,google_one": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Loom is a separate video messaging software, not in candidate list."
+  },
+  "v1|gemini-3.5-flash-lite|CALENDLY|canva": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Calendly is a distinct scheduling service, not Canva."
+  },
+  "v1|gemini-3.5-flash-lite|ZAPIER|pipedrive,otter,amplitude,jira,miro": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Zapier is not in the candidate vendor list."
+  },
+  "v1|gemini-3.5-flash-lite|AIRTABLE|jira,adobe_cc,gitlab,hubspot,miro": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Airtable is not in the candidate vendor list."
+  },
+  "v1|gemini-3.5-flash-lite|DOCUSIGN|box,adobe_cc,dropbox": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "DocuSign is not in the candidate vendor list."
+  },
+  "v1|gemini-3.5-flash-lite|1PASSWORD AGILEBITS|gitlab,otter,jetbrains": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "1Password is not in the candidate vendor list."
+  },
+  "v1|gemini-3.5-flash-lite|TYPEFORM SL|zoom,salesforce,slack": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Typeform is not in the candidate vendor list."
+  },
+  "v1|gemini-3.5-flash-lite|SENTRY IO|miro,notion,ms_teams,jetbrains,asana": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Sentry is an error tracking software, not in the list."
+  },
+  "v1|gemini-3.5-flash-lite|ATLASSIAN|trello,jira,gitlab,asana,notion": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Atlassian is a parent company owning Jira and Trello."
+  },
+  "v1|gemini-3.5-flash-lite|ZOHO|zoho_crm,zoho_books,zoom,hotjar,google_workspace": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Parent company name could refer to multiple Zoho products."
+  },
+  "v1|gemini-3.5-flash-lite|MICROSOFT|ms_teams,miro,jira,adobe_cc,postman": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Parent company name could refer to several different Microsoft products."
+  },
+  "v1|gemini-3.5-flash-lite|INTUIT|quickbooks,mailchimp,otter,notion,google_workspace": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Intuit is a parent company with multiple products."
+  },
+  "v1|gemini-3.5-flash-lite|GOOGLE INDIA|google_one,google_workspace,adobe_cc,jira,ms_teams": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Parent company name could refer to multiple different products."
+  },
+  "v1|gemini-3.5-flash-lite|ASANA YOGA STUDIO|asana,miro,canva,datadog,postman": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Statement line is for a yoga studio, not software."
+  },
+  "v1|gemini-3.5-flash-lite|ZOOMCAR INDIA|zoom,google_workspace,ms_teams,jira,zoho_crm": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Zoomcar is a car rental service, not the video conferencing software."
+  },
+  "v1|gemini-3.5-flash-lite|MIRO FURNITURE MART|miro,jira,hotjar": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Miro Furniture Mart is a physical furniture store, not software."
+  },
+  "v1|gemini-3.5-flash-lite|MONDAY MORNING CAFE|monday,miro,notion": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Monday Morning Cafe is a restaurant or coffee shop."
+  },
+  "v1|gemini-3.5-flash-lite|BOX8 FOOD ORDER|box,dropbox": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "The line refers to a food order, not a software subscription."
+  },
+  "v1|gemini-3.5-flash-lite|NOTION PRESS BOOKS|notion,zoho_books,box,quickbooks,freshsales": {
+    "vendor_id": "notion",
+    "confidence": "high",
+    "reason": "Statement mentions Notion, matching the Notion software vendor."
+  },
+  "v1|gemini-3.5-flash-lite|FIGMENT RESTAURANT|figma,asana,postman,greythr,jetbrains": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Figment Restaurant is a dining establishment, not software."
+  },
+  "v1|gemini-3.5-flash-lite|SLACKERS BAR AND GRILL|slack,asana,trello,adobe_cc,semrush": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Statement is for a restaurant and bar, not software."
+  },
+  "v1|gemini-3.5-flash-lite|VERCELLI PASTA HOUSE|vercel,trello,asana,clickup,postman": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Vercelli Pasta House is a restaurant, not the software vendor Vercel."
+  },
+  "v1|gemini-3.5-flash-lite|TRELLIS HOME DECOR|trello,vercel,zoho_crm,miro,keka": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Trellis Home Decor is a physical goods or retail business."
+  },
+  "v2|gemini-3.5-flash-lite|INTUIT QBOOKS ONLINE|quickbooks,box,zoho_books,github,mailchimp": {
+    "vendor_id": "quickbooks",
+    "confidence": "high",
+    "reason": "Statement line explicitly names Intuit QuickBooks Online."
+  },
+  "v2|gemini-3.5-flash-lite|LOOM|zoom,trello,monday,google_workspace,google_one": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Loom is not in the candidate list."
+  },
+  "v2|gemini-3.5-flash-lite|CALENDLY|canva": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Calendly is not in the candidate list."
+  },
+  "v2|gemini-3.5-flash-lite|ZAPIER|pipedrive,otter,amplitude,jira,miro": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Zapier is not in the candidate list."
+  },
+  "v2|gemini-3.5-flash-lite|AIRTABLE|jira,adobe_cc,gitlab,hubspot,miro": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Airtable is not in the candidate list."
+  },
+  "v2|gemini-3.5-flash-lite|DOCUSIGN|box,adobe_cc,dropbox": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Docusign is not in the candidate list."
+  },
+  "v2|gemini-3.5-flash-lite|1PASSWORD AGILEBITS|gitlab,otter,jetbrains": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Vendor 1Password is not in the candidate list."
+  },
+  "v2|gemini-3.5-flash-lite|TYPEFORM SL|zoom,salesforce,slack": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Typeform is not in the candidate list."
+  },
+  "v2|gemini-3.5-flash-lite|SENTRY IO|miro,notion,ms_teams,jetbrains,asana": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Sentry.io is not in the candidate list."
+  },
+  "v2|gemini-3.5-flash-lite|ATLASSIAN|trello,jira,gitlab,asana,notion": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Atlassian is a parent company owning Jira and Trello."
+  },
+  "v2|gemini-3.5-flash-lite|ZOHO|zoho_crm,zoho_books,zoom,hotjar,google_workspace": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Parent company name could refer to multiple Zoho products."
+  },
+  "v2|gemini-3.5-flash-lite|MICROSOFT|ms_teams,miro,jira,adobe_cc,postman": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Parent company name that could mean several products."
+  },
+  "v2|gemini-3.5-flash-lite|INTUIT|quickbooks,mailchimp,otter,notion,google_workspace": {
+    "vendor_id": "quickbooks",
+    "confidence": "high",
+    "reason": "Intuit is the parent company of QuickBooks."
+  },
+  "v2|gemini-3.5-flash-lite|GOOGLE INDIA|google_one,google_workspace,adobe_cc,jira,ms_teams": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Google India Pvt Ltd is a parent entity, not a specific software product."
+  },
+  "v2|gemini-3.5-flash-lite|ASANA YOGA STUDIO|asana,miro,canva,datadog,postman": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "The line is for a yoga studio, not the software vendor."
+  },
+  "v2|gemini-3.5-flash-lite|ZOOMCAR INDIA|zoom,google_workspace,ms_teams,jira,zoho_crm": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Zoomcar is a car rental business, not Zoom software."
+  },
+  "v2|gemini-3.5-flash-lite|BOX8 FOOD ORDER|box,dropbox": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "The line refers to a food order, not a software subscription."
+  },
+  "v2|gemini-3.5-flash-lite|MIRO FURNITURE MART|miro,jira,hotjar": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Line refers to a furniture store, not software."
+  },
+  "v2|gemini-3.5-flash-lite|NOTION PRESS BOOKS|notion,zoho_books,box,quickbooks,freshsales": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Notion Press Books is a publishing service, not Notion software."
+  },
+  "v2|gemini-3.5-flash-lite|MONDAY MORNING CAFE|monday,miro,notion": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "The line is a cafe purchase, not the software vendor."
+  },
+  "v2|gemini-3.5-flash-lite|FIGMENT RESTAURANT|figma,asana,postman,greythr,jetbrains": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Figment Restaurant is a dining establishment, not the software vendor Figma."
+  },
+  "v2|gemini-3.5-flash-lite|SLACKERS BAR AND GRILL|slack,asana,trello,adobe_cc,semrush": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Statement line refers to a bar and grill, not software."
+  },
+  "v2|gemini-3.5-flash-lite|VERCELLI PASTA HOUSE|vercel,trello,asana,clickup,postman": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Vercelli Pasta House is a restaurant, not the software vendor Vercel."
+  },
+  "v2|gemini-3.5-flash-lite|TRELLIS HOME DECOR|trello,vercel,zoho_crm,miro,keka": {
+    "vendor_id": "none",
+    "confidence": "high",
+    "reason": "Trellis Home Decor is a home decor business, not Trello."
+  }
+}
