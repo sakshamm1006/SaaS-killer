@@ -3,6 +3,7 @@
 Outputs (in data/synthetic/):
   transactions.csv         -> what the normalizer is allowed to see
   ground_truth_vendors.csv -> the answer key (txn_id -> vendor_id, blank = not SaaS)
+  subscriptions_truth.csv  -> plan and seat count of every subscription
 """
 import csv
 import json
@@ -48,11 +49,20 @@ def pick_vendors(vendors, rng):
 
 def make_subscription_rows(vendors, rng):
     rows = []
+    subs = []  # the truth about each subscription (plan, seats), saved for later steps
     for v in pick_vendors(vendors, rng):
         plan = rng.choice(v["plans"])
         seats = 1 if v["pricing_model"] == "flat" else rng.randint(3, 25)
         day = rng.randint(1, 28)  # 28 max -> no February problems
         amount = plan["price_per_seat_inr_monthly"] * seats
+        subs.append({
+            "vendor_id": v["id"],
+            "pricing_model": v["pricing_model"],
+            "plan": plan["name"],
+            "seats": seats,
+            "price_per_seat_inr": plan["price_per_seat_inr_monthly"],
+            "billing_day": day,
+        })
         for d in month_dates(END_DATE, N_MONTHS, day):
             rows.append({
                 "date": d.isoformat(),
@@ -60,7 +70,7 @@ def make_subscription_rows(vendors, rng):
                 "amount_inr": amount,
                 "vendor_id": v["id"],
             })
-    return rows
+    return rows, subs
 
 
 def make_noise_rows(rng):
@@ -90,7 +100,8 @@ def main():
     with open(VENDORS_PATH, encoding="utf-8") as f:
         vendors = json.load(f)
 
-    rows = make_subscription_rows(vendors, rng) + make_noise_rows(rng)
+    sub_rows, subs = make_subscription_rows(vendors, rng)
+    rows = sub_rows + make_noise_rows(rng)
     rows.sort(key=lambda r: (r["date"], r["description"]))
     for i, r in enumerate(rows, start=1):
         r["txn_id"] = f"T{i:04d}"
@@ -100,6 +111,9 @@ def main():
               ["date", "description", "amount_inr", "txn_id"], rows)
     write_csv(OUT_DIR / "ground_truth_vendors.csv",
               ["txn_id", "vendor_id"], rows)
+    write_csv(OUT_DIR / "subscriptions_truth.csv",
+              ["vendor_id", "pricing_model", "plan", "seats", "price_per_seat_inr", "billing_day"],
+              subs)
 
     n_saas = sum(1 for r in rows if r["vendor_id"])
     print(f"{len(rows)} transactions written ({n_saas} SaaS, {len(rows) - n_saas} noise)")
